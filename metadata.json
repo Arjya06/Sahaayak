@@ -1,0 +1,8 @@
+{
+  "name": "Sign Language to Voice Relay",
+  "description": "A real-time web application that uses your camera to detect hand gestures and translate them into spoken English using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
